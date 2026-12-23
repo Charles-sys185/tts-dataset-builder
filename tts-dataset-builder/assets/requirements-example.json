@@ -1,0 +1,13 @@
+{
+  "dataset_id": "home-tts-demo",
+  "title": "家庭机器人TTS小批评测集",
+  "objective": "覆盖自然交流和复杂读法，验证业务语音质量",
+  "total": 4,
+  "input_policy": "standardized",
+  "source_policy": "new_only",
+  "groups": [
+    {"scene": "日常闲聊", "difficulty": "低", "language": "Chinese", "count": 2, "focus": "自然问候和短应答"},
+    {"scene": "日程与提醒", "difficulty": "中", "language": "Chinese", "count": 1, "focus": "时间展开和关键信息"},
+    {"scene": "学习与问答", "difficulty": "高", "language": "Chinese", "count": 1, "focus": "平翘舌辨音压力"}
+  ]
+}

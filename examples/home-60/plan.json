@@ -1,0 +1,797 @@
+{
+  "schema_version": 1,
+  "dataset_id": "bumi-home-tts-60-demo",
+  "title": "Bumi 家庭场景 TTS 首轮建集验证（60条）",
+  "objective": "覆盖家庭陪伴机器人六类场景，检查自然表达、标准读法、辨音、长内容与关键信息；用于独立建集流程验收",
+  "total": 60,
+  "input_policy": "standardized",
+  "source_policy": "new_only",
+  "length_limits": {
+    "short_max": 15,
+    "medium_max": 45
+  },
+  "groups": [
+    {
+      "group_id": "G01",
+      "scene": "日常闲聊",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 4,
+      "focus": "自然问候、应答与短口语",
+      "required_terms": []
+    },
+    {
+      "group_id": "G02",
+      "scene": "日常闲聊",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 5,
+      "focus": "多音字、数字、多句停连",
+      "required_terms": []
+    },
+    {
+      "group_id": "G03",
+      "scene": "日常闲聊",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 1,
+      "focus": "连续相近词语与清晰区分",
+      "required_terms": []
+    },
+    {
+      "group_id": "G04",
+      "scene": "情绪陪伴",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 3,
+      "focus": "日常承接与轻松交流",
+      "required_terms": []
+    },
+    {
+      "group_id": "G05",
+      "scene": "情绪陪伴",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 6,
+      "focus": "安慰、鼓励、分享喜悦和不同情境",
+      "required_terms": []
+    },
+    {
+      "group_id": "G06",
+      "scene": "情绪陪伴",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 1,
+      "focus": "细腻情绪转换、长句停连",
+      "required_terms": []
+    },
+    {
+      "group_id": "G07",
+      "scene": "学习与问答",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 2,
+      "focus": "普通解释和自然问句",
+      "required_terms": []
+    },
+    {
+      "group_id": "G08",
+      "scene": "学习与问答",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 4,
+      "focus": "数字单位、多音字、符号展开",
+      "required_terms": []
+    },
+    {
+      "group_id": "G09",
+      "scene": "学习与问答",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 4,
+      "focus": "绕口令、近音、复杂公式",
+      "required_terms": []
+    },
+    {
+      "group_id": "G10",
+      "scene": "故事与播报",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 2,
+      "focus": "短叙述与场景描写",
+      "required_terms": []
+    },
+    {
+      "group_id": "G11",
+      "scene": "故事与播报",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 5,
+      "focus": "引语、多句衔接、叙事节奏",
+      "required_terms": []
+    },
+    {
+      "group_id": "G12",
+      "scene": "故事与播报",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "长",
+      "count": 3,
+      "focus": "多角色与连续长篇完整性",
+      "required_terms": []
+    },
+    {
+      "group_id": "G13",
+      "scene": "日程与提醒",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 3,
+      "focus": "常规确认和提醒",
+      "required_terms": []
+    },
+    {
+      "group_id": "G14",
+      "scene": "日程与提醒",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 5,
+      "focus": "时间日期、金额和数量准确",
+      "required_terms": []
+    },
+    {
+      "group_id": "G15",
+      "scene": "日程与提醒",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 2,
+      "focus": "多条件日程、纠正和顺序",
+      "required_terms": []
+    },
+    {
+      "group_id": "G16",
+      "scene": "指令与互动",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 4,
+      "focus": "简短设备动作反馈",
+      "required_terms": []
+    },
+    {
+      "group_id": "G17",
+      "scene": "指令与互动",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 5,
+      "focus": "动作、状态、否定、多步骤确认",
+      "required_terms": []
+    },
+    {
+      "group_id": "G18",
+      "scene": "指令与互动",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "count": 1,
+      "focus": "连续多事项约束和反向指令",
+      "required_terms": []
+    }
+  ],
+  "slots": [
+    {
+      "id": "TTS-001",
+      "group_id": "G01",
+      "scene": "日常闲聊",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "自然问候、应答与短口语",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-002",
+      "group_id": "G01",
+      "scene": "日常闲聊",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "自然问候、应答与短口语",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-003",
+      "group_id": "G01",
+      "scene": "日常闲聊",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "自然问候、应答与短口语",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-004",
+      "group_id": "G01",
+      "scene": "日常闲聊",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "自然问候、应答与短口语",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-005",
+      "group_id": "G02",
+      "scene": "日常闲聊",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "多音字、数字、多句停连",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-006",
+      "group_id": "G02",
+      "scene": "日常闲聊",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "多音字、数字、多句停连",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-007",
+      "group_id": "G02",
+      "scene": "日常闲聊",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "多音字、数字、多句停连",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-008",
+      "group_id": "G02",
+      "scene": "日常闲聊",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "多音字、数字、多句停连",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-009",
+      "group_id": "G02",
+      "scene": "日常闲聊",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "多音字、数字、多句停连",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-010",
+      "group_id": "G03",
+      "scene": "日常闲聊",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "连续相近词语与清晰区分",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-011",
+      "group_id": "G04",
+      "scene": "情绪陪伴",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "日常承接与轻松交流",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-012",
+      "group_id": "G04",
+      "scene": "情绪陪伴",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "日常承接与轻松交流",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-013",
+      "group_id": "G04",
+      "scene": "情绪陪伴",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "日常承接与轻松交流",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-014",
+      "group_id": "G05",
+      "scene": "情绪陪伴",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "安慰、鼓励、分享喜悦和不同情境",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-015",
+      "group_id": "G05",
+      "scene": "情绪陪伴",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "安慰、鼓励、分享喜悦和不同情境",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-016",
+      "group_id": "G05",
+      "scene": "情绪陪伴",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "安慰、鼓励、分享喜悦和不同情境",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-017",
+      "group_id": "G05",
+      "scene": "情绪陪伴",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "安慰、鼓励、分享喜悦和不同情境",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-018",
+      "group_id": "G05",
+      "scene": "情绪陪伴",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "安慰、鼓励、分享喜悦和不同情境",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-019",
+      "group_id": "G05",
+      "scene": "情绪陪伴",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "安慰、鼓励、分享喜悦和不同情境",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-020",
+      "group_id": "G06",
+      "scene": "情绪陪伴",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "细腻情绪转换、长句停连",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-021",
+      "group_id": "G07",
+      "scene": "学习与问答",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "普通解释和自然问句",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-022",
+      "group_id": "G07",
+      "scene": "学习与问答",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "普通解释和自然问句",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-023",
+      "group_id": "G08",
+      "scene": "学习与问答",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "数字单位、多音字、符号展开",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-024",
+      "group_id": "G08",
+      "scene": "学习与问答",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "数字单位、多音字、符号展开",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-025",
+      "group_id": "G08",
+      "scene": "学习与问答",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "数字单位、多音字、符号展开",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-026",
+      "group_id": "G08",
+      "scene": "学习与问答",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "数字单位、多音字、符号展开",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-027",
+      "group_id": "G09",
+      "scene": "学习与问答",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "绕口令、近音、复杂公式",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-028",
+      "group_id": "G09",
+      "scene": "学习与问答",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "绕口令、近音、复杂公式",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-029",
+      "group_id": "G09",
+      "scene": "学习与问答",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "绕口令、近音、复杂公式",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-030",
+      "group_id": "G09",
+      "scene": "学习与问答",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "绕口令、近音、复杂公式",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-031",
+      "group_id": "G10",
+      "scene": "故事与播报",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "短叙述与场景描写",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-032",
+      "group_id": "G10",
+      "scene": "故事与播报",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "短叙述与场景描写",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-033",
+      "group_id": "G11",
+      "scene": "故事与播报",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "引语、多句衔接、叙事节奏",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-034",
+      "group_id": "G11",
+      "scene": "故事与播报",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "引语、多句衔接、叙事节奏",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-035",
+      "group_id": "G11",
+      "scene": "故事与播报",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "引语、多句衔接、叙事节奏",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-036",
+      "group_id": "G11",
+      "scene": "故事与播报",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "引语、多句衔接、叙事节奏",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-037",
+      "group_id": "G11",
+      "scene": "故事与播报",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "引语、多句衔接、叙事节奏",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-038",
+      "group_id": "G12",
+      "scene": "故事与播报",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "长",
+      "focus_hint": "多角色与连续长篇完整性",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-039",
+      "group_id": "G12",
+      "scene": "故事与播报",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "长",
+      "focus_hint": "多角色与连续长篇完整性",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-040",
+      "group_id": "G12",
+      "scene": "故事与播报",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "长",
+      "focus_hint": "多角色与连续长篇完整性",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-041",
+      "group_id": "G13",
+      "scene": "日程与提醒",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "常规确认和提醒",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-042",
+      "group_id": "G13",
+      "scene": "日程与提醒",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "常规确认和提醒",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-043",
+      "group_id": "G13",
+      "scene": "日程与提醒",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "常规确认和提醒",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-044",
+      "group_id": "G14",
+      "scene": "日程与提醒",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "时间日期、金额和数量准确",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-045",
+      "group_id": "G14",
+      "scene": "日程与提醒",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "时间日期、金额和数量准确",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-046",
+      "group_id": "G14",
+      "scene": "日程与提醒",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "时间日期、金额和数量准确",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-047",
+      "group_id": "G14",
+      "scene": "日程与提醒",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "时间日期、金额和数量准确",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-048",
+      "group_id": "G14",
+      "scene": "日程与提醒",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "时间日期、金额和数量准确",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-049",
+      "group_id": "G15",
+      "scene": "日程与提醒",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "多条件日程、纠正和顺序",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-050",
+      "group_id": "G15",
+      "scene": "日程与提醒",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "多条件日程、纠正和顺序",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-051",
+      "group_id": "G16",
+      "scene": "指令与互动",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "简短设备动作反馈",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-052",
+      "group_id": "G16",
+      "scene": "指令与互动",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "简短设备动作反馈",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-053",
+      "group_id": "G16",
+      "scene": "指令与互动",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "简短设备动作反馈",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-054",
+      "group_id": "G16",
+      "scene": "指令与互动",
+      "difficulty": "低",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "简短设备动作反馈",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-055",
+      "group_id": "G17",
+      "scene": "指令与互动",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "动作、状态、否定、多步骤确认",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-056",
+      "group_id": "G17",
+      "scene": "指令与互动",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "动作、状态、否定、多步骤确认",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-057",
+      "group_id": "G17",
+      "scene": "指令与互动",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "动作、状态、否定、多步骤确认",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-058",
+      "group_id": "G17",
+      "scene": "指令与互动",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "动作、状态、否定、多步骤确认",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-059",
+      "group_id": "G17",
+      "scene": "指令与互动",
+      "difficulty": "中",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "动作、状态、否定、多步骤确认",
+      "required_terms": []
+    },
+    {
+      "id": "TTS-060",
+      "group_id": "G18",
+      "scene": "指令与互动",
+      "difficulty": "高",
+      "language": "Chinese",
+      "length": "不限",
+      "focus_hint": "连续多事项约束和反向指令",
+      "required_terms": []
+    }
+  ]
+}

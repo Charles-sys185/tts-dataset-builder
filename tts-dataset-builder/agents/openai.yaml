@@ -1,0 +1,4 @@
+interface:
+  display_name: "TTS评测集构建"
+  short_description: "从业务需求生成、审核、编辑并导出可用于TTS评测的文本集"
+  default_prompt: "使用 $tts-dataset-builder 生成并质检一批TTS评测文本。"

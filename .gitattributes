@@ -1,0 +1,3 @@
+# Preserve the checked example and skill bytes across Windows/Linux checkouts.
+examples/home-60/** -text
+tts-dataset-builder/** -text

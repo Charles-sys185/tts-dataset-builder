@@ -1,0 +1,28 @@
+{
+  "dataset_id": "bumi-home-tts-60-demo",
+  "title": "Bumi 家庭场景 TTS 首轮建集验证（60条）",
+  "objective": "覆盖家庭陪伴机器人六类场景，检查自然表达、标准读法、辨音、长内容与关键信息；用于独立建集流程验收",
+  "total": 60,
+  "input_policy": "standardized",
+  "source_policy": "new_only",
+  "groups": [
+    {"scene":"日常闲聊","difficulty":"低","count":4,"focus":"自然问候、应答与短口语"},
+    {"scene":"日常闲聊","difficulty":"中","count":5,"focus":"多音字、数字、多句停连"},
+    {"scene":"日常闲聊","difficulty":"高","count":1,"focus":"连续相近词语与清晰区分"},
+    {"scene":"情绪陪伴","difficulty":"低","count":3,"focus":"日常承接与轻松交流"},
+    {"scene":"情绪陪伴","difficulty":"中","count":6,"focus":"安慰、鼓励、分享喜悦和不同情境"},
+    {"scene":"情绪陪伴","difficulty":"高","count":1,"focus":"细腻情绪转换、长句停连"},
+    {"scene":"学习与问答","difficulty":"低","count":2,"focus":"普通解释和自然问句"},
+    {"scene":"学习与问答","difficulty":"中","count":4,"focus":"数字单位、多音字、符号展开"},
+    {"scene":"学习与问答","difficulty":"高","count":4,"focus":"绕口令、近音、复杂公式"},
+    {"scene":"故事与播报","difficulty":"低","count":2,"focus":"短叙述与场景描写"},
+    {"scene":"故事与播报","difficulty":"中","count":5,"focus":"引语、多句衔接、叙事节奏"},
+    {"scene":"故事与播报","difficulty":"高","count":3,"length":"长","focus":"多角色与连续长篇完整性"},
+    {"scene":"日程与提醒","difficulty":"低","count":3,"focus":"常规确认和提醒"},
+    {"scene":"日程与提醒","difficulty":"中","count":5,"focus":"时间日期、金额和数量准确"},
+    {"scene":"日程与提醒","difficulty":"高","count":2,"focus":"多条件日程、纠正和顺序"},
+    {"scene":"指令与互动","difficulty":"低","count":4,"focus":"简短设备动作反馈"},
+    {"scene":"指令与互动","difficulty":"中","count":5,"focus":"动作、状态、否定、多步骤确认"},
+    {"scene":"指令与互动","difficulty":"高","count":1,"focus":"连续多事项约束和反向指令"}
+  ]
+}

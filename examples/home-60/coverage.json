@@ -1,0 +1,36 @@
+{
+  "dataset_id": "bumi-home-tts-60-demo",
+  "revision": "reviewed-1",
+  "state": "frozen",
+  "cases": 60,
+  "unique_texts": 60,
+  "intentional_reuse_cases": 0,
+  "approved_readings": 60,
+  "pending_readings": [],
+  "coverage": {
+    "scene": {
+      "学习与问答": 10,
+      "情绪陪伴": 10,
+      "指令与互动": 10,
+      "故事与播报": 10,
+      "日常闲聊": 10,
+      "日程与提醒": 10
+    },
+    "difficulty": {
+      "中": 30,
+      "低": 18,
+      "高": 12
+    },
+    "language": {
+      "Chinese": 60
+    }
+  },
+  "plan_differences": [],
+  "ready_to_freeze": true,
+  "bumi_csv_bytes": 24811,
+  "bumi_csv_issues": [],
+  "files_sha256": {
+    "dataset-frozen.json": "234af5d5da7618c02a6edad78e0d3096da5523603bf9718079ef290f503bab0d",
+    "dataset.csv": "9f6bb9ad90c9d9a9171200273075ba6f3c88b615a9969db3d351b104dba60183"
+  }
+}
