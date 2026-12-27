@@ -1,0 +1,21 @@
+name: Offline dataset verification
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      matrix:
+        python: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Run contract and split tests
+        run: python -B -m unittest discover -s tts-dataset-builder/tests -v
+      - name: Check the frozen example
+        run: python -B tts-dataset-builder/scripts/dataset_contract.py check examples/home-60/dataset-frozen.json
